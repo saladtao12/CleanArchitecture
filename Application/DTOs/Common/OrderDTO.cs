@@ -1,0 +1,19 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Application.DTOs.Common
+{
+	public class OrderDTO
+	{
+		public int Id { get; set; }
+		public int UserId { get; set; }
+		public DateTime OrderDate { get; set; }
+		public string Status { get; set; } = null!;
+		public decimal TotalAmount { get; set; }
+		public string ShippingAddress { get; set; } = null!;
+		public string? Notes { get; set; }
+	}
+}
